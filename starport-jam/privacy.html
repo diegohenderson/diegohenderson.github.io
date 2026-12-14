@@ -1,0 +1,350 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#0b0a1f" media="(prefers-color-scheme: dark)" />
+  <meta name="theme-color" content="#f6f3ff" media="(prefers-color-scheme: light)" />
+  <title>Starport Jam — Privacy Policy</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f6f3ff;
+      --bg-accent: rgba(124, 58, 237, 0.10);
+      --panel: #ffffff;
+      --text: #1c1830;
+      --muted: #5e5878;
+      --accent: #6d28d9;
+      --accent-2: #b45309;
+      --line: #ddd5f2;
+      --chip: rgba(109, 40, 217, 0.08);
+      --shadow: 0 20px 55px rgba(38, 20, 80, 0.10);
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0b0a1f;
+        --bg-accent: rgba(123, 47, 247, 0.25);
+        --panel: #14102b;
+        --text: #e9e4f7;
+        --muted: #a99cc7;
+        --accent: #c084fc;
+        --accent-2: #fbbf24;
+        --line: #2d2252;
+        --chip: rgba(192, 132, 252, 0.14);
+        --shadow: 0 24px 60px rgba(0, 0, 0, 0.35);
+      }
+    }
+    * { box-sizing: border-box; }
+    html { -webkit-text-size-adjust: 100%; }
+    body {
+      margin: 0;
+      padding: clamp(20px, 5vw, 48px) 16px 64px;
+      background:
+        radial-gradient(1100px 480px at 85% -10%, var(--bg-accent), transparent 62%),
+        radial-gradient(900px 420px at -10% 20%, var(--bg-accent), transparent 55%),
+        var(--bg);
+      color: var(--text);
+      font: 16px/1.65 system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    }
+    main {
+      max-width: 820px;
+      margin: 0 auto;
+      background: var(--panel);
+      border: 1px solid var(--line);
+      border-radius: 22px;
+      padding: clamp(22px, 5vw, 52px);
+      box-shadow: var(--shadow);
+    }
+    header { margin-bottom: 8px; }
+    .eyebrow {
+      margin: 0;
+      letter-spacing: 0.32em;
+      text-transform: uppercase;
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--accent);
+    }
+    h1 { margin: 6px 0 6px; font-size: clamp(28px, 6vw, 42px); line-height: 1.12; letter-spacing: -0.01em; }
+    .meta { color: var(--muted); margin: 0 0 26px; font-size: 14px; }
+    h2 {
+      margin: 40px 0 10px;
+      font-size: clamp(18px, 3.6vw, 21px);
+      line-height: 1.3;
+      color: var(--text);
+      border-bottom: 1px solid var(--line);
+      padding-bottom: 8px;
+    }
+    h2 .num { color: var(--accent); font-weight: 700; margin-right: 8px; }
+    h3 { margin: 22px 0 6px; font-size: 16px; }
+    p { margin: 12px 0; }
+    ul { padding-left: 22px; margin: 10px 0; }
+    li { margin: 7px 0; }
+    a { color: var(--accent); text-underline-offset: 2px; }
+    strong { font-weight: 650; }
+    .lead { font-size: 17px; }
+    .fill {
+      white-space: nowrap;
+      border-bottom: 2px dashed var(--accent-2);
+      color: var(--accent-2);
+      font-weight: 650;
+    }
+    .note {
+      border-left: 3px solid var(--accent);
+      background: var(--chip);
+      border-radius: 0 10px 10px 0;
+      padding: 10px 14px;
+      font-size: 15px;
+      color: var(--text);
+    }
+    .summary {
+      display: grid;
+      gap: 10px;
+      padding: 0;
+      list-style: none;
+      margin: 14px 0;
+    }
+    .summary li {
+      background: var(--chip);
+      border-radius: 12px;
+      padding: 10px 14px;
+      margin: 0;
+    }
+    .summary li::before { content: "✦"; color: var(--accent); margin-right: 10px; }
+    table { width: 100%; border-collapse: collapse; margin: 14px 0; font-size: 14px; }
+    th, td { text-align: left; vertical-align: top; padding: 10px 12px; border: 1px solid var(--line); }
+    th { background: var(--chip); font-weight: 650; }
+    .table-wrap { overflow-x: auto; }
+    footer {
+      margin-top: 46px;
+      padding-top: 18px;
+      border-top: 1px solid var(--line);
+      color: var(--muted);
+      font-size: 13px;
+    }
+    footer p { margin: 4px 0; }
+    @media (max-width: 520px) {
+      main { border-radius: 16px; }
+      .summary li { padding: 9px 12px; }
+    }
+    @media print {
+      body { background: #fff; color: #111; padding: 0; }
+      main { background: #fff; border: 0; box-shadow: none; padding: 0; }
+      h2 { color: #111; }
+      .eyebrow { color: #555; }
+      .note, .summary li { background: #f4f4f4; }
+      a { color: #111; }
+    }
+  </style>
+</head>
+<body>
+<main>
+  <header>
+    <p class="eyebrow">Starport Jam</p>
+    <h1>Privacy Policy</h1>
+    <p class="meta">Effective date: <strong>10 December 2026</strong></p>
+  </header>
+
+  <p class="lead">
+    This Privacy Policy explains how Diego Henderson ("we", "us")
+    handles information in the Android game <strong>Starport Jam</strong> (the "Game").
+    The Game is playable offline and has no accounts, and we keep data collection to what the
+    platform services it uses require.
+  </p>
+
+  <h2>1. Summary</h2>
+  <ul class="summary">
+    <li>Your game progress, settings and purchase entitlements are stored <strong>only on your device</strong>. We do not run a server and there are no accounts.</li>
+    <li>The Game shows ads through <strong>Google AdMob</strong> (with Google's consent tool, UMP). The ad SDK may collect device identifiers, app interactions, diagnostics and your IP address.</li>
+    <li>In-app purchases are processed by <strong>Google Play Billing</strong>. We never see or receive your payment card details.</li>
+    <li>The Game is <strong>not directed at children under 13</strong>, and we do not knowingly collect personal information from children.</li>
+    <li>You can contact us at idovoco@gmail.com for any privacy question or request.</li>
+  </ul>
+
+  <h2>2. Information stored on your device</h2>
+  <p>
+    The Game saves your progress (level, coins, lives, power-ups, daily rewards), your settings
+    (music, sound, vibration) and your purchase entitlements locally, using Android app storage
+    (Capacitor Preferences) or the browser's local storage when the Game runs on the web.
+    This information <strong>never leaves your device</strong> and is not sent to us or to any
+    server we control.
+  </p>
+  <p>
+    Uninstalling the Game or clearing its data deletes it from the device. If Android Backup is
+    enabled on your device, Android may keep a backup of the app's local data and restore it when
+    you reinstall; you can manage or delete that backup in your device's backup settings.
+  </p>
+
+  <h2>3. Advertising, consent and diagnostics</h2>
+  <p>
+    The Game shows advertising served by <strong>Google AdMob</strong>, part of Google LLC
+    (1600 Amphitheatre Parkway, Mountain View, CA 94043, USA). Ads appear as interstitials,
+    optional rewarded videos (you choose to watch them for in-game rewards) and, if enabled,
+    a banner.
+  </p>
+  <p>
+    The Google Mobile Ads SDK may collect and process the following data automatically,
+    depending on your device and consent, for advertising, analytics and fraud prevention:
+  </p>
+  <ul>
+    <li>device and other identifiers, including the Android <strong>advertising ID</strong> (or a deleted/zeroed ID if you reset it) and app set ID;</li>
+    <li>technical device and app information (model, operating system, app version, language);</li>
+    <li>your <strong>IP address</strong>, from which an <strong>approximate (coarse) location</strong> can be estimated (the Game never requests precise location);</li>
+    <li><strong>app interactions</strong>, such as app launches, taps, ad impressions and clicks, and video views;</li>
+    <li><strong>diagnostics</strong>, such as crash logs, app launch time, hang rate and energy usage.</li>
+  </ul>
+  <p>
+    Google uses this information to serve and measure ads, limit ad frequency, fight fraud and,
+    where you consent, personalize ads. Google's handling is described in the
+    <a href="https://policies.google.com/privacy" rel="noopener">Google Privacy Policy</a> and
+    <a href="https://policies.google.com/technologies/ads" rel="noopener">How Google uses information from sites or apps that use our services</a>.
+  </p>
+  <h3>Consent (UMP) and how to change it</h3>
+  <p>
+    Where required (for example the EEA, the UK and Switzerland), the Game asks for your consent
+    before requesting ads, using Google's User Messaging Platform. You can refuse personalized
+    ads and still play.
+  </p>
+  <p>
+    You can <strong>change or withdraw your consent at any time</strong> from the Game's Settings
+    screen, using the privacy options entry (Settings → Privacy options, shown where the consent
+    rules require it), or by opening the consent message again when the Game offers it. On your
+    device you can also reset or delete your advertising ID in
+    <strong>Android settings → Google → Ads</strong>, which limits the identifiers available to
+    the ad SDK.
+  </p>
+
+  <h2>4. Purchases and purchase history</h2>
+  <p>
+    The Game offers optional in-app purchases (coin packs, Remove Ads, Starter Pack, Booster
+    Bundle). All payments are processed by <strong>Google Play Billing</strong>; Google is the
+    merchant of record.
+  </p>
+  <p>
+    We do not receive your name, address or payment card details. The Game receives
+    <strong>purchase history information</strong> from Google Play Billing, such as the product
+    identifier, order identifier, purchase token and purchase state, which is used to deliver
+    your item, restore non-consumable purchases and store the entitlement on your device.
+    Google Play keeps the payment record as required by law. Refunds and purchase reviews are
+    handled by <a href="https://support.google.com/googleplay" rel="noopener">Google Play support</a>.
+  </p>
+
+  <h2>5. What the Game does not collect</h2>
+  <ul>
+    <li>No account, name, email, phone number or postal address.</li>
+    <li>No precise location, contacts, camera, microphone, photos or files.</li>
+    <li>No user-generated content, chat or social features.</li>
+    <li>No analytics or crash-reporting SDK beyond the advertising and diagnostics service described above.</li>
+  </ul>
+
+  <h2>6. Why information is processed (legal bases)</h2>
+  <ul>
+    <li><strong>Consent</strong> (GDPR Art. 6(1)(a)): personalized advertising and related identifiers where consent is required. You can withdraw it at any time through the privacy options.</li>
+    <li><strong>Legitimate interests</strong> (Art. 6(1)(f)): serving non-personalized ads, fraud prevention and keeping the Game secure and functional.</li>
+    <li><strong>Performance of a contract</strong> (Art. 6(1)(b)): delivering the purchases you make through Google Play.</li>
+  </ul>
+
+  <h2>7. Sharing and third parties</h2>
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr><th>Service</th><th>Provider</th><th>Purpose</th><th>Policy</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>AdMob + UMP consent</td>
+          <td>Google LLC</td>
+          <td>Advertising, consent management, diagnostics</td>
+          <td><a href="https://policies.google.com/privacy" rel="noopener">policies.google.com/privacy</a></td>
+        </tr>
+        <tr>
+          <td>Google Play Billing</td>
+          <td>Google LLC</td>
+          <td>Processing in-app purchases</td>
+          <td><a href="https://policies.google.com/privacy" rel="noopener">policies.google.com/privacy</a></td>
+        </tr>
+        <tr>
+          <td>Google Play services</td>
+          <td>Google LLC</td>
+          <td>Platform services required on Android</td>
+          <td><a href="https://policies.google.com/privacy" rel="noopener">policies.google.com/privacy</a></td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+  <p>We do not sell your personal information for money.</p>
+
+  <h2>8. International transfers</h2>
+  <p>
+    Google may process data in the United States and other countries. Where required, transfers
+    are covered by Google's standard contractual clauses and safeguards described in Google's
+    privacy policy.
+  </p>
+
+  <h2>9. Retention</h2>
+  <p>
+    Local game data stays on your device until you delete it (clear data or uninstall), or is
+    restored from your own device backup as described in section 2. Advertising-related data is
+    retained by Google according to its own policies. Purchase records are kept by Google Play as
+    required by law. If you email us, we keep your message only as long as needed to answer it.
+  </p>
+
+  <h2>10. Your choices and rights</h2>
+  <p>
+    Depending on where you live (EEA/UK GDPR, California CPRA and similar laws) you may have the
+    right to access, correct, delete, restrict or object to processing, to withdraw consent, to
+    data portability and to lodge a complaint with your data protection authority.
+  </p>
+  <ul>
+    <li>Change ad consent: in-Game privacy options (Settings → Privacy options, where shown) or Android ad settings.</li>
+    <li>Reset or delete the advertising ID: Android settings → Google → Ads.</li>
+    <li>Delete local data: Android settings → Apps → Starport Jam → Storage → Clear data (or uninstall).</li>
+    <li>
+      Because the Game has no accounts or user data on our servers, we usually cannot identify you
+      to fulfil a request; we will nonetheless respond to requests sent to
+      idovoco@gmail.com. For data held by Google, use
+      <a href="https://myaccount.google.com" rel="noopener">Google's account controls</a>.
+    </li>
+    <li>
+      California residents: we do not sell personal information. Sharing for cross-context
+      behavioral advertising may occur through AdMob; opt out via the privacy options or device
+      settings described above.
+    </li>
+  </ul>
+
+  <h2>11. Children's privacy</h2>
+  <p>
+    The Game is not directed at children under 13 (under 16 in some countries), and we do not
+    knowingly collect personal information from children. If you are a parent or guardian and
+    believe a child has used the Game, contact us at idovoco@gmail.com;
+    you can also clear the Game's local data on the device. Ad requests are not tagged as
+    child-directed.
+  </p>
+
+  <h2>12. Security</h2>
+  <p>
+    Game data stays on your device, protected by the Android app sandbox. Communication with
+    Google services uses encrypted connections (HTTPS/TLS). No method of storage is entirely
+    secure, but we limit the data involved by design.
+  </p>
+
+  <h2>13. Changes to this policy</h2>
+  <p>
+    We may update this policy when the Game or applicable law changes. The new version will be
+    published at this URL with a new effective date, and material changes will also be reflected
+    in the Game's store listing.
+  </p>
+
+  <h2>14. Contact</h2>
+  <p>
+    Questions or privacy requests:<br />
+    <strong>Diego Henderson</strong><br />
+    Email: <strong>idovoco@gmail.com</strong>
+  </p>
+
+  <footer>
+    <p>Starport Jam · Privacy Policy</p>
+    <p>This policy describes the Android game Starport Jam. It does not cover Google Play or other Google services, which have their own policies.</p>
+  </footer>
+</main>
+</body>
+</html>
